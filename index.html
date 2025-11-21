@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.2.0/aframe.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/ar.js@3.3.2/aframe/build/aframe-ar.js"></script>
+  </head>
+
+  <body style="margin: 0; overflow: hidden;">
+    <a-scene
+      embedded
+      vr-mode-ui="enabled: false"
+      arjs="sourceType: webcam; trackingMethod: geo; debugUIEnabled: false;">
+
+      <a-entity
+        gps-entity-place="latitude: 35.4212529; longitude: 136.7598808;"
+        gltf-model="url(pink_character.glb)"
+        scale="2 2 2"
+        rotation="0 180 0">
+      </a-entity>
+
+      <a-camera gps-camera></a-camera>
+    </a-scene>
+  </body>
+</html>
